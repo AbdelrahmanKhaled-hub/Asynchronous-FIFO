@@ -1,0 +1,6 @@
+"D:/new hard/Sessions El temsa7/Assignments/CDC/ASYNC_FIFO/src/DF_SYNC.v"
+"D:/new hard/Sessions El temsa7/Assignments/CDC/ASYNC_FIFO/src/FIFO_WR.v"
+"D:/new hard/Sessions El temsa7/Assignments/CDC/ASYNC_FIFO/src/FIFO_RD.v"
+"D:/new hard/Sessions El temsa7/Assignments/CDC/ASYNC_FIFO/src/FIFO_MEM_CNTRL.v"
+"D:/new hard/Sessions El temsa7/Assignments/CDC/ASYNC_FIFO/src/ASYNC_FIFO.v"
+"D:/new hard/Sessions El temsa7/Assignments/CDC/ASYNC_FIFO/src/ASYNC_FIFO_tb.v"

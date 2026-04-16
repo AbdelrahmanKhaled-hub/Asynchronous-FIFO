@@ -1,0 +1,24 @@
+This project implements an Asynchronous FIFO in SystemVerilog for safe data transfer between two independent clock domains. The design ensures reliable clock domain crossing (CDC) using Gray-coded pointers and synchronizers to prevent metastability.
+
+Features
+1. Dual-clock FIFO (independent read/write clocks)
+2. Gray code pointer synchronization
+3. Full and empty flag generation
+4. Metastability mitigation using multi-stage synchronizers
+5. Parameterizable data width and depth
+6. Self-checking testbench for functional verification
+
+Design Architecture
+🔹 Core Components
+        1.  Dual-Port Memory
+        2.  Stores FIFO data for concurrent read/write access
+        3.  Write Logic (Write Clock Domain)
+        4.  Write pointer increment
+        5.  Full flag generation
+        6.  Read Logic (Read Clock Domain)
+        7.  Read pointer increment
+        8.  Empty flag generation
+        9.  Pointer Synchronization
+        10. Gray code conversion
+        11. Two-stage flip-flop synchronizers
+
